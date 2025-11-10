@@ -37,7 +37,7 @@ ssh-keygen -t rsa -N "" -f ~/.ssh/id_rsa
 cat ~/.ssh/id_rsa.pub
 ````
 
-### Control node
+### Compute node
 
 Open the sshd_config on the compute node.
 
